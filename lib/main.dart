@@ -4,6 +4,9 @@ import 'package:news_task/presentation/scrrens/splash_screen.dart';
 void main() {
   runApp(const MyApp());
 }
+////sdsdsadasdas
+///asdasd
+///
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
